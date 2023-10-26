@@ -24,7 +24,7 @@ Nature : blue tones
   - Animaux ![#1d4e89](https://placehold.co/15x15/1d4e89/1d4e89.png) #1d4e89 rgba(29, 78, 137, 1)
 
  
-Philosophie
+Philosophie : violet tones - see https://coolors.co/palettes/popular/violet, 5th on left with 5625 likes
   - Portraits 
   - Espoir 
   - Création 
@@ -35,14 +35,14 @@ Philosophie
   - Etre 
   - Apprentissage 
 
-Attitudes
+Attitudes: gray tones - see https://coolors.co/palettes/popular/gray, 10th on left with 5959 likes
   - Musique, chant 
   - Mouvement 
   - Toucher 
   - Sommeil 
 
 
-Saisons
+Saisons: green tones - see https://coolors.co/palettes/popular/green, 5th on right with 13.7k likes
   - Automne 
   - Hiver 
   - Printemps 
