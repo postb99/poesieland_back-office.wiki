@@ -20,8 +20,8 @@ Nature : green tones
   - Jardin, paysage ![#4ad66d](https://placehold.co/15x15/4ad66d/4ad66d.png) #4ad66d rgba(74, 214, 109, 1)
   - Eau douce ![#25a244](https://placehold.co/15x15/25a244/25a244.png) #25a244 rgba(37, 162, 68, 1)
   - Ciel ![#1a7431](https://placehold.co/15x15/1a7431/1a7431.png) #1a7431 rgba(26, 116, 49, 1)
-  - Mer ![#155d27](https://placehold.co/15x15/155d27/155d27.png) #155d27 rgba(21, 93, 39, 1)
-  - Animaux ![#10451d](https://placehold.co/15x15/10451d/10451d.png) #10451d rgba(16, 69, 29, 1)
+  - Mer ![#10451d](https://placehold.co/15x15/10451d/10451d.png) #10451d rgba(16, 69, 29, 1)
+  - Animaux ![#1e2f23](https://placehold.co/15x15/1e2f23/1e2f23.png) #1e2f23 rgba(30, 47, 35, 1)
  
 Philosophie : violet tones
  - Enfance  ![#f7ebfd](https://placehold.co/15x15/f7ebfd/f7ebfd.png) #f7ebfd rgba(247, 235, 253, 1)
