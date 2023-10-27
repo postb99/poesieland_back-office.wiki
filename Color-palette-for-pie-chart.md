@@ -8,13 +8,13 @@ Amour : rose tones
   - Amitié ![#ffe5ec](https://placehold.co/15x15/ffe5ec/ffe5ec.png) #ffe5ec rgba(255, 229, 236, 1)
 
 Ombres et lumières : yellow/brown tones
-  - Aube ![#ffe169](https://placehold.co/15x15/ffe169/ffe169.png) #ffe169 rgba(255, 225, 105, 1)
-  - Ville ![#edc531](https://placehold.co/15x15/edc531/edc531.png) #edc531 rgba(237, 197, 49, 1)
-  - Crépuscule ![#c9a227](https://placehold.co/15x15/c9a227/c9a227.png) #c9a227 rgba(201, 162, 39, 1)
-  - Lune ![#a47e1b](https://placehold.co/15x15/a47e1b/a47e1b.png) a47e1b #rgba(164, 126, 27, 1)
-  - Nuit ![#805b10](https://placehold.co/15x15/805b10/805b10.png) 805b10 #rgba(128, 91, 16, 1)
+  - Aube ![#f4e409](https://placehold.co/15x15/f4e409/f4e409.png) #f4e409 rgba(244, 228, 9, 1)
+  - Lune ![#eeba0b](https://placehold.co/15x15/eeba0b/eeba0b.png) #eeba0b rgba(238, 186, 11, 1)
+  - Ville ![#c36f09](https://placehold.co/15x15/c36f09/c36f09.png) #c36f09 rgba(195, 111, 9, 1)
+  - Crépuscule ![#a63c06](https://placehold.co/15x15/a63c06/a63c06.png) #a63c06 rgba(166, 60, 6, 1)
+  - Nuit ![#710000](https://placehold.co/15x15/710000/710000.png) 710000 rgba(113, 0, 0, 1)
 
-Nature : blue tones
+Nature : green tones - see https://coolors.co/palettes/popular/green, 5th on right with 13.7k likes
   - Flore ![#3fc1c0](https://placehold.co/15x15/3fc1c0/3fc1c0.png) #3fc1c0 rgba(63, 193, 192, 1)
   - Jardin, paysage ![#20bac5](https://placehold.co/15x15/20bac5/20bac5.png) #20bac5 rgba(32, 186, 197, 1)
   - Eau douce ![#04a6c2](https://placehold.co/15x15/04a6c2/04a6c2.png) #04a6c2 rgba(4, 166, 194, 1)
@@ -35,14 +35,13 @@ Philosophie : violet tones - see https://coolors.co/palettes/popular/violet, 5th
   - Etre 
   - Apprentissage 
 
-Attitudes: gray tones - see https://coolors.co/palettes/popular/gray, 10th on left with 5959 likes
-  - Musique, chant 
-  - Mouvement 
-  - Toucher 
-  - Sommeil 
+Attitudes : blue tones
+  - Musique, chant ![#3fc1c0](https://placehold.co/15x15/3fc1c0/3fc1c0.png) #3fc1c0 rgba(63, 193, 192, 1)
+  - Mouvement ![#04a6c2](https://placehold.co/15x15/04a6c2/04a6c2.png) #04a6c2 rgba(4, 166, 194, 1)
+  - Toucher ![#0f80aa](https://placehold.co/15x15/0f80aa/0f80aa.png) #0f80aa rgba(15, 128, 170, 1)
+  - Sommeil ![#1d4e89](https://placehold.co/15x15/1d4e89/1d4e89.png) #1d4e89 rgba(29, 78, 137, 1)
 
-
-Saisons: green tones - see https://coolors.co/palettes/popular/green, 5th on right with 13.7k likes
+Saisons: orange tones
   - Automne 
   - Hiver 
   - Printemps 
