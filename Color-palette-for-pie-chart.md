@@ -23,16 +23,16 @@ Nature : green tones
   - Mer ![#155d27](https://placehold.co/15x15/155d27/155d27.png) #155d27 rgba(21, 93, 39, 1)
   - Animaux ![#10451d](https://placehold.co/15x15/10451d/10451d.png) #10451d rgba(16, 69, 29, 1)
  
-Philosophie : violet tones - see https://coolors.co/palettes/popular/violet, 5th on left with 5625 likes
-  - Portraits 
-  - Espoir 
-  - Création 
-  - Enfance 
-  - Foi 
-  - Révolte 
-  - Temps 
-  - Etre 
-  - Apprentissage 
+Philosophie : violet tones
+ - Enfance  ![#f7ebfd](https://placehold.co/15x15/f7ebfd/f7ebfd.png) #f7ebfd rgba(247, 235, 253, 1)
+ - Espoir ![#eabffa](https://placehold.co/15x15/eabffa/eabffa.png) #eabffa rgba(234, 191, 250, 1)
+ - Création ![#dc93f6](https://placehold.co/15x15/dc93f6/dc93f6.png) #dc93f6 rgba(220, 147, 246, 1)
+ - Foi ![#cb5df1](https://placehold.co/15x15/cb5df1/cb5df1.png) #cb5df1 rgba(203, 93, 241, 1)
+ - Portraits ![#b333e9](https://placehold.co/15x15/b333e9/b333e9.png) #b333e9 rgba(179, 51, 233, 1)
+ - Temps ![#8c07dd](https://placehold.co/15x15/8c07dd/8c07dd.png) #8c07dd rgba(140, 7, 221, 1)
+ - Etre ![#6910a8](https://placehold.co/15x15/6910a8/6910a8.png) #6910a8 rgba(105, 16, 168, 1)
+ - Apprentissage![#461873](https://placehold.co/15x15/461873/461873.png) #461873 rgba(70, 24, 115, 1)
+ - Révolte ![#3d0066](https://placehold.co/15x15/3d0066/3d0066.png) #3d0066 rgba(61, 0, 102, 1)
 
 Attitudes : blue tones
   - Musique, chant ![#3fc1c0](https://placehold.co/15x15/3fc1c0/3fc1c0.png) #3fc1c0 rgba(63, 193, 192, 1)
