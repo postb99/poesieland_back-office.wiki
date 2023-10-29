@@ -41,7 +41,7 @@ Attitudes : blue tones
   - Sommeil ![#1d4e89](https://placehold.co/15x15/1d4e89/1d4e89.png) #1d4e89 rgba(29, 78, 137, 1)
 
 Saisons: orange tones
-  - Printemps ![#ffb627](https://placehold.co/15x15/ffb627/ffb627.png) #ffb627 rgba(204, 88, 3, 1)
+  - Printemps ![#ffb627](https://placehold.co/15x15/ffb627/ffb627.png) #ffb627 rgba(255, 182, 39, 1)
   - Eté ![#ff9505](https://placehold.co/15x15/ff9505/ff9505.png) #ff9505 rgba(255, 149, 5, 1)
   - Automne ![#e2711d](https://placehold.co/15x15/e2711d/e2711d.png) #e2711d rgba(226, 113, 29, 1)
   - Hiver ![#cc5803](https://placehold.co/15x15/cc5803/cc5803.png) #cc5803 rgba(204, 88, 3, 1)
