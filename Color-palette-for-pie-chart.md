@@ -17,7 +17,7 @@ Ombres et lumières : yellow/brown tones
 Nature : green tones
   - Neige ![#b7efc5](https://placehold.co/15x15/b7efc5/b7efc5.png) #b7efc5 rgba(183, 239, 197, 1)
   - Flore ![#92e6a7](https://placehold.co/15x15/92e6a7/92e6a7.png) #92e6a7 rgba(146, 230, 167, 1)
-  - Jardin, paysage ![#4ad66d](https://placehold.co/15x15/4ad66d/4ad66d.png) #4ad66d rgba(74, 214, 109, 1)
+  - Jardin et paysage ![#4ad66d](https://placehold.co/15x15/4ad66d/4ad66d.png) #4ad66d rgba(74, 214, 109, 1)
   - Eau douce ![#25a244](https://placehold.co/15x15/25a244/25a244.png) #25a244 rgba(37, 162, 68, 1)
   - Ciel ![#1a7431](https://placehold.co/15x15/1a7431/1a7431.png) #1a7431 rgba(26, 116, 49, 1)
   - Mer ![#10451d](https://placehold.co/15x15/10451d/10451d.png) #10451d rgba(16, 69, 29, 1)
@@ -35,7 +35,7 @@ Philosophie : violet tones
  - Révolte ![#3d0066](https://placehold.co/15x15/3d0066/3d0066.png) #3d0066 rgba(61, 0, 102, 1)
 
 Attitudes : blue tones
-  - Musique, chant ![#3fc1c0](https://placehold.co/15x15/3fc1c0/3fc1c0.png) #3fc1c0 rgba(63, 193, 192, 1)
+  - Musique et chant ![#3fc1c0](https://placehold.co/15x15/3fc1c0/3fc1c0.png) #3fc1c0 rgba(63, 193, 192, 1)
   - Mouvement ![#04a6c2](https://placehold.co/15x15/04a6c2/04a6c2.png) #04a6c2 rgba(4, 166, 194, 1)
   - Toucher ![#0f80aa](https://placehold.co/15x15/0f80aa/0f80aa.png) #0f80aa rgba(15, 128, 170, 1)
   - Sommeil ![#1d4e89](https://placehold.co/15x15/1d4e89/1d4e89.png) #1d4e89 rgba(29, 78, 137, 1)
