@@ -1,10 +1,10 @@
 # Colors for basic graphs
 
-- Standard blue rgba(72, 149, 239, 1) ![#4895ef](https://placehold.co/15x15/4895ef/4895ef.png)
-- Second blue rgba(76, 201, 240, 1) ![#4cc9f0](https://placehold.co/15x15/4cc9f0/4cc9f0.png)
+- Standardblue rgba(76, 201, 240, 1) ![#4cc9f0](https://placehold.co/15x15/4cc9f0/4cc9f0.png)
+- Second blue rgba(72, 149, 239, 1) ![#4895ef](https://placehold.co/15x15/4895ef/4895ef.png)
 - Third blue rgba(67, 97, 238, 1) ![#4361ee](https://placehold.co/15x15/4361ee/4361ee.png)
 
-Blue gradation based on third blue from 0.3: rgba(67, 97, 238, 0.3)
+Blue gradation based on second blue from 0.4: rgba(72, 149, 239, 0.4)
 
 # Colors for season's categories
 
