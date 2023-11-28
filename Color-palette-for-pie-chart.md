@@ -30,7 +30,7 @@ Nature : green tones
   - Animaux ![#1e2f23](https://placehold.co/15x15/1e2f23/1e2f23.png) #1e2f23 rgba(30, 47, 35, 1)
  
 Philosophie : violet tones
- - Enfance  ![#f7ebfd](https://placehold.co/15x15/f7ebfd/f7ebfd.png) #f7ebfd rgba(247, 235, 253, 1)
+ - Enfance et adolescence ![#f7ebfd](https://placehold.co/15x15/f7ebfd/f7ebfd.png) #f7ebfd rgba(247, 235, 253, 1)
  - Espoir ![#eabffa](https://placehold.co/15x15/eabffa/eabffa.png) #eabffa rgba(234, 191, 250, 1)
  - Création ![#dc93f6](https://placehold.co/15x15/dc93f6/dc93f6.png) #dc93f6 rgba(220, 147, 246, 1)
  - Foi ![#cb5df1](https://placehold.co/15x15/cb5df1/cb5df1.png) #cb5df1 rgba(203, 93, 241, 1)
