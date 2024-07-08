@@ -46,8 +46,8 @@ Attitudes : coral tones
   - Toucher ![#f47205](https://placehold.co/15x15/f47205/f47205.png) #f47205 rgba(244, 114, 5, 1)
   - Sommeil ![#d16204](https://placehold.co/15x15/d16204/d16204.png) #d16204 rgba(209, 98, 4, 1)
 
-Saisons: green/grey tones
+Saisons: green/blue tones
   - Printemps ![#b3e2a7](https://placehold.co/15x15/b3e2a7/b3e2a7.png) #b3e2a7 rgba(179, 226, 167, 1)
   - Eté ![#80b9ad](https://placehold.co/15x15/80b9ad/80b9ad.png) #80b9ad rgba(128, 185, 173, 1)
   - Automne ![#6295a2](https://placehold.co/15x15/6295a2/6295a2.png) #6295a2 rgba(98, 149, 162, 1)
-  - Hiver ![#498AC5](https://placehold.co/15x15/498AC5/498AC5.png) #498AC5 rgba(73, 138, 197, 1)
+  - Hiver ![#498AB9](https://placehold.co/15x15/498AB9/498AB9.png) #498AB9 rgba(73, 138, 185, 1)
