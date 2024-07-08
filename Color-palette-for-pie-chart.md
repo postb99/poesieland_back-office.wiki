@@ -21,13 +21,13 @@ Ombres et lumières : yellow/brown tones
   - Nuit ![#710000](https://placehold.co/15x15/710000/710000.png) 710000 rgba(113, 0, 0, 1)
 
 Nature : green tones
-  - Neige ![#9aeee4](https://placehold.co/15x15/9aeee4/9aeee4.png) #9aeee4 rgba()
-  - Flore ![#7be9dc](https://placehold.co/15x15/7be9dc/7be9dc.png) #7be9dc rgba()
-  - Jardin et paysage ![#3ddfcd](https://placehold.co/15x15/3ddfcd/3ddfcd.png) #3ddfcd rgba(74, 214, 109, 1)
-  - Eau douce ![#1db8a6](https://placehold.co/15x15/1db8a6/1db8a6.png) #1db8a6 rgba(37, 162, 68, 1)
-  - Ciel ![#137a6e](https://placehold.co/15x15/137a6e/137a6e.png) #137a6e rgba(26, 116, 49, 1)
-  - Mer ![#0e5c53](https://placehold.co/15x15/0e5c53/0e5c53.png) #0e5c53 rgba(16, 69, 29, 1)
-  - Animaux ![#093d37](https://placehold.co/15x15/093d37/093d37.png) #093d37 rgba(30, 47, 35, 1)
+  - Neige ![#9aeee4](https://placehold.co/15x15/9aeee4/9aeee4.png) #9aeee4 rgba(154, 238, 228, 1)
+  - Flore ![#7be9dc](https://placehold.co/15x15/7be9dc/7be9dc.png) #7be9dc rgba(123, 233, 220, 1)
+  - Jardin et paysage ![#3ddfcd](https://placehold.co/15x15/3ddfcd/3ddfcd.png) #3ddfcd rgba(61, 223, 205, 1)
+  - Eau douce ![#1db8a6](https://placehold.co/15x15/1db8a6/1db8a6.png) #1db8a6 rgba(29, 184, 166, 1)
+  - Ciel ![#137a6e](https://placehold.co/15x15/137a6e/137a6e.png) #137a6e rgba(19, 122, 110, 1)
+  - Mer ![#0e5c53](https://placehold.co/15x15/0e5c53/0e5c53.png) #0e5c53 rgba(14, 92, 83, 1)
+  - Faune ![#093d37](https://placehold.co/15x15/093d37/093d37.png) #093d37 rgba(9, 61, 55, 1)
  
 Philosophie : violet tones
  - Enfance et adolescence ![#f7ebfd](https://placehold.co/15x15/f7ebfd/f7ebfd.png) #f7ebfd rgba(247, 235, 253, 1)
