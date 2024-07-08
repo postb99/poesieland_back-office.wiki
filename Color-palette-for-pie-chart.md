@@ -25,7 +25,7 @@ Nature : green tones
   - Flore ![#7be9dc](https://placehold.co/15x15/7be9dc/7be9dc.png) #7be9dc rgba()
   - Jardin et paysage ![#3ddfcd](https://placehold.co/15x15/3ddfcd/3ddfcd.png) #3ddfcd rgba(74, 214, 109, 1)
   - Eau douce ![#1db8a6](https://placehold.co/15x15/1db8a6/1db8a6.png) #1db8a6 rgba(37, 162, 68, 1)
-  - Ciel ![#0137a6e](https://placehold.co/15x15/0137a6e/0137a6e.png) #0137a6e rgba(26, 116, 49, 1)
+  - Ciel ![#137a6e](https://placehold.co/15x15/137a6e/137a6e.png) #137a6e rgba(26, 116, 49, 1)
   - Mer ![#0e5c53](https://placehold.co/15x15/0e5c53/0e5c53.png) #0e5c53 rgba(16, 69, 29, 1)
   - Animaux ![#093d37](https://placehold.co/15x15/093d37/093d37.png) #093d37 rgba(30, 47, 35, 1)
  
