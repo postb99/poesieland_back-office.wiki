@@ -20,7 +20,7 @@ Ombres et lumières : yellow/brown tones
   - Crépuscule ![#a63c06](https://placehold.co/15x15/a63c06/a63c06.png) #a63c06 rgba(166, 60, 6, 1)
   - Nuit ![#710000](https://placehold.co/15x15/710000/710000.png) 710000 rgba(113, 0, 0, 1)
 
-Nature : turquoisetones
+Nature : turquoise tones
   - Neige ![#9aeee4](https://placehold.co/15x15/9aeee4/9aeee4.png) #9aeee4 rgba(154, 238, 228, 1)
   - Flore ![#7be9dc](https://placehold.co/15x15/7be9dc/7be9dc.png) #7be9dc rgba(123, 233, 220, 1)
   - Jardin et paysage ![#3ddfcd](https://placehold.co/15x15/3ddfcd/3ddfcd.png) #3ddfcd rgba(61, 223, 205, 1)
@@ -46,8 +46,8 @@ Attitudes : coral tones
   - Toucher ![#f47205](https://placehold.co/15x15/f47205/f47205.png) #f47205 rgba(244, 114, 5, 1)
   - Sommeil ![#d16204](https://placehold.co/15x15/d16204/d16204.png) #d16204 rgba(209, 98, 4, 1)
 
-Saisons: orange tones
-  - Printemps ![#ffb627](https://placehold.co/15x15/ffb627/ffb627.png) #ffb627 rgba(255, 182, 39, 1)
-  - Eté ![#ff9505](https://placehold.co/15x15/ff9505/ff9505.png) #ff9505 rgba(255, 149, 5, 1)
-  - Automne ![#e2711d](https://placehold.co/15x15/e2711d/e2711d.png) #e2711d rgba(226, 113, 29, 1)
-  - Hiver ![#cc5803](https://placehold.co/15x15/cc5803/cc5803.png) #cc5803 rgba(204, 88, 3, 1)
+Saisons: green/brown tones
+  - Printemps ![#6d8567](https://placehold.co/15x15/6d8567/6d8567.png) #6d8567 rgba(109, 133, 103, 1)
+  - Eté ![#9dac7d](https://placehold.co/15x15/9dac7d/9dac7d.png) #9dac7d rgba(157, 172, 125, 1)
+  - Automne ![#aca975](https://placehold.co/15x15/aca975/aca975.png) #aca975 rgba(172, 169, 117, 1)
+  - Hiver ![#817b57](https://placehold.co/15x15/817b57/817b57.png) #817b57 rgba(129, 123, 97, 1)
