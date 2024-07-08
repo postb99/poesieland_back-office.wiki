@@ -13,7 +13,7 @@ Amour : rose tones
   - Femme ![#ff8fab](https://placehold.co/15x15/ff8fab/ff8fab.png) #ff8fab rgb(255, 143, 171, 1)
   - Aimé (amant) ![#fb6f92](https://placehold.co/15x15/fb6f92/fb6f92.png) #fb6f92 rgba(251, 111, 146, 1)
 
-Ombres et lumières : yellow/brown tones
+Ombres et lumières : brown tones
   - Aube ![#dbc257](https://placehold.co/15x15/dbc257/dbc257.png) #dbc257 rgba(219, 194, 87, 1)
   - Lune ![#c6a337](https://placehold.co/15x15/c6a337/c6a337.png) #c6a337 rgba(198, 163, 55, 1)
   - Ville ![#989758](https://placehold.co/15x15/989758/989758.png) #989758 rgba(152, 151, 88, 1)
@@ -46,8 +46,8 @@ Attitudes : coral tones
   - Toucher ![#f47205](https://placehold.co/15x15/f47205/f47205.png) #f47205 rgba(244, 114, 5, 1)
   - Sommeil ![#d16204](https://placehold.co/15x15/d16204/d16204.png) #d16204 rgba(209, 98, 4, 1)
 
-Saisons: green/brown tones
-  - Printemps ![#6d8567](https://placehold.co/15x15/6d8567/6d8567.png) #6d8567 rgba(109, 133, 103, 1)
-  - Eté ![#9dac7d](https://placehold.co/15x15/9dac7d/9dac7d.png) #9dac7d rgba(157, 172, 125, 1)
-  - Automne ![#aca975](https://placehold.co/15x15/aca975/aca975.png) #aca975 rgba(172, 169, 117, 1)
-  - Hiver ![#817b57](https://placehold.co/15x15/817b57/817b57.png) #817b57 rgba(129, 123, 97, 1)
+Saisons: grey/rose tones
+  - Printemps ![#d3d4cc](https://placehold.co/15x15/d3d4cc/d3d4cc.png) #d3d4cc rgba(211, 212, 204, 1)
+  - Eté ![#98a49f](https://placehold.co/15x15/98a49f/98a49f.png) #98a49f rgba(152, 164, 159, 1)
+  - Automne ![#cdc4bd](https://placehold.co/15x15/cdc4bd/cdc4bd.png) #cdc4bd rgba(205, 196, 189, 1)
+  - Hiver ![#d1cbcc](https://placehold.co/15x15/d1cbcc/d1cbcc.png) #d1cbcc rgba(209, 203, 204, 1)
