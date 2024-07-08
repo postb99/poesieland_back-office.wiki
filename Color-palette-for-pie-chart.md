@@ -14,11 +14,11 @@ Amour : rose tones
   - Aimé (amant) ![#fb6f92](https://placehold.co/15x15/fb6f92/fb6f92.png) #fb6f92 rgba(251, 111, 146, 1)
 
 Ombres et lumières : yellow/brown tones
-  - Aube ![#f4e409](https://placehold.co/15x15/f4e409/f4e409.png) #f4e409 rgba(244, 228, 9, 1)
-  - Lune ![#eeba0b](https://placehold.co/15x15/eeba0b/eeba0b.png) #eeba0b rgba(238, 186, 11, 1)
-  - Ville ![#c36f09](https://placehold.co/15x15/c36f09/c36f09.png) #c36f09 rgba(195, 111, 9, 1)
-  - Crépuscule ![#a63c06](https://placehold.co/15x15/a63c06/a63c06.png) #a63c06 rgba(166, 60, 6, 1)
-  - Nuit ![#710000](https://placehold.co/15x15/710000/710000.png) 710000 rgba(113, 0, 0, 1)
+  - Aube ![#dbc257](https://placehold.co/15x15/dbc257/dbc257.png) #dbc257 rgba(219, 194, 87, 1)
+  - Lune ![#c6a337](https://placehold.co/15x15/c6a337/c6a337.png) #c6a337 rgba(198, 163, 55, 1)
+  - Ville ![#989758](https://placehold.co/15x15/989758/989758.png) #989758 rgba(152, 151, 88, 1)
+  - Crépuscule ![#816729](https://placehold.co/15x15/816729/816729.png) #816729 rgba(129, 103, 41, 1)
+  - Nuit ![#5b4d0b](https://placehold.co/15x15/5b4d0b/5b4d0b.png) #5b4d0b rgba(91, 77, 11, 1)
 
 Nature : turquoise tones
   - Neige ![#9aeee4](https://placehold.co/15x15/9aeee4/9aeee4.png) #9aeee4 rgba(154, 238, 228, 1)
