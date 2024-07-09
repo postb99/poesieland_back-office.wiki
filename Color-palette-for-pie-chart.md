@@ -6,6 +6,8 @@
 
 # Colors for season's categories
 
+https://encycolorpedia.fr/named
+
 Amour : rose tones
   - Amitié ![#ffe5ec](https://placehold.co/15x15/ffe5ec/ffe5ec.png) #ffe5ec rgba(255, 229, 236, 1)
   - Amour malheureux ![#ffc2d1](https://placehold.co/15x15/ffc2d1/ffc2d1.png) #ffc2d1 rgba(255, 194, 209, 1)
