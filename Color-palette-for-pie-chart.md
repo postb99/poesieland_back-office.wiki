@@ -13,7 +13,7 @@ Amour : rose tones
   - Femme ![#ff8fab](https://placehold.co/15x15/ff8fab/ff8fab.png) #ff8fab rgb(255, 143, 171, 1)
   - Aimé (amant) ![#fb6f92](https://placehold.co/15x15/fb6f92/fb6f92.png) #fb6f92 rgba(251, 111, 146, 1)
 
-Ombres et lumières : yellow tones
+Ombres et lumières : orange/brown tones
   - Aube ![#ffcb60](https://placehold.co/15x15/ffcb60/ffcb60.png) #ffcb60 rgba(255, 203, 96, 1)
   - Lune ![#fdf1b8](https://placehold.co/15x15/fdf1b8/fdf1b8.png) #fdf1b8 rgba(253, 241, 184, 1)
   - Ville ![#989758](https://placehold.co/15x15/989758/989758.png) #989758 rgba(152, 151, 88, 1)
