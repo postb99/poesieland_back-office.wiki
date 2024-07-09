@@ -13,7 +13,7 @@ Amour : rose tones
   - Femme ![#ff8fab](https://placehold.co/15x15/ff8fab/ff8fab.png) #ff8fab rgb(255, 143, 171, 1)
   - Aimé (amant) ![#fb6f92](https://placehold.co/15x15/fb6f92/fb6f92.png) #fb6f92 rgba(251, 111, 146, 1)
 
-Ombres et lumières : brown tones
+Ombres et lumières : yellow tones
   - Aube ![#dbc257](https://placehold.co/15x15/dbc257/dbc257.png) #dbc257 rgba(219, 194, 87, 1)
   - Lune ![#c6a337](https://placehold.co/15x15/c6a337/c6a337.png) #c6a337 rgba(198, 163, 55, 1)
   - Ville ![#989758](https://placehold.co/15x15/989758/989758.png) #989758 rgba(152, 151, 88, 1)
@@ -23,8 +23,8 @@ Ombres et lumières : brown tones
 Nature : blue tones
   - Neige ![#f4fefe](https://placehold.co/15x15/f4fefe/f4fefe.png) #f4fefe rgba(244, 254, 254, 1)
   - Flore ![#5472ae](https://placehold.co/15x15/5472ae/5472ae.png) #5472ae rgba(84, 114, 174, 1)
-  - Jardin et paysage ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
-  - Eau douce ![#79f8f8](https://placehold.co/15x15/79f8f8/79f8f8.png) #79f8f8 rgba(121, 248, 248, 1)
+  - Jardin et paysage ![#79f8f8](https://placehold.co/15x15/79f8f8/79f8f8.png) #79f8f8 rgba(121, 248, 248, 1)
+  - Eau douce ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
   - Ciel ![#77b5fe](https://placehold.co/15x15/77b5fe/77b5fe.png) #77b5fe rgba(119, 181, 254, 1)
   - Mer ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
   - Faune ![#048b9a](https://placehold.co/15x15/048b9a/048b9a.png) #048b9a rgba(4, 139, 154, 1)
