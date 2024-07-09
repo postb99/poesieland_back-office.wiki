@@ -17,8 +17,8 @@ Ombres et lumières : yellow tones
   - Aube ![#ffcb60](https://placehold.co/15x15/ffcb60/ffcb60.png) #ffcb60 rgba(255, 203, 96, 1)
   - Lune ![#fdf1b8](https://placehold.co/15x15/fdf1b8/fdf1b8.png) #fdf1b8 rgba(253, 241, 184, 1)
   - Ville ![#989758](https://placehold.co/15x15/989758/989758.png) #989758 rgba(152, 151, 88, 1)
-  - Crépuscule ![#816729](https://placehold.co/15x15/816729/816729.png) #816729 rgba(129, 103, 41, 1)
-  - Nuit ![#5b4d0b](https://placehold.co/15x15/5b4d0b/5b4d0b.png) #5b4d0b rgba(91, 77, 11, 1)
+  - Crépuscule ![#b36700](https://placehold.co/15x15/b36700/b36700.png) #b36700 rgba(179, 103, 0, 1)
+  - Nuit ![#2f1b0c](https://placehold.co/15x15/2f1b0c/2f1b0c.png) #2f1b0c rgba(47, 27, 12, 1)
 
 Nature : blue tones
   - Neige ![#f4fefe](https://placehold.co/15x15/f4fefe/f4fefe.png) #f4fefe rgba(244, 254, 254, 1)
