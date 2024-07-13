@@ -30,7 +30,7 @@ Nature : blue tones
   - Ciel ![#77b5fe](https://placehold.co/15x15/77b5fe/77b5fe.png) #77b5fe rgba(119, 181, 254, 1)
   - Mer ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
   - Faune ![#048b9a](https://placehold.co/15x15/048b9a/048b9a.png) #048b9a rgba(4, 139, 154, 1)
-  - Climat ![#26619c](https://placehold.co/15x15/26619c/26619c.png) #26619c rgba(247, 235, 253, 1)
+  - Climat ![#327ab7](https://placehold.co/15x15/327ab7/327ab7.png) #327ab7 rgb(50, 122, 183, 1)
 
  
 Philosophie : violet tones
