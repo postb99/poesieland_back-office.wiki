@@ -30,11 +30,11 @@ Nature : blue tones
   - Ciel ![#77b5fe](https://placehold.co/15x15/77b5fe/77b5fe.png) #77b5fe rgba(119, 181, 254, 1)
   - Mer ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
   - Faune ![#048b9a](https://placehold.co/15x15/048b9a/048b9a.png) #048b9a rgba(4, 139, 154, 1)
-  - Climat ![#048b9a](https://placehold.co/15x15/048b9a/048b9a.png) #048b9a rgb(38, 97, 156, 1)
+  - Climat ![#26619c](https://placehold.co/15x15/26619c/26619c.png) #26619c rgba(247, 235, 253, 1)
 
  
 Philosophie : violet tones
- - Enfance et adolescence ![#26619c](https://placehold.co/15x15/26619c/26619c.png) #26619c rgba(247, 235, 253, 1)
+ - Enfance et adolescence ![#F5EBFD](https://placehold.co/15x15/F5EBFD/F5EBFD.png) #F5EBFD rgba(247, 235, 253, 1)
  - Espoir ![#eabffa](https://placehold.co/15x15/eabffa/eabffa.png) #eabffa rgba(234, 191, 250, 1)
  - Création ![#dc93f6](https://placehold.co/15x15/dc93f6/dc93f6.png) #dc93f6 rgba(220, 147, 246, 1)
  - Foi ![#cb5df1](https://placehold.co/15x15/cb5df1/cb5df1.png) #cb5df1 rgba(203, 93, 241, 1)
