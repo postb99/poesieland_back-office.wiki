@@ -10,8 +10,8 @@ https://encycolorpedia.fr/named
 
 Amour : rose tones
   - Amitié ![#fee7f0](https://placehold.co/15x15/fee7f0/fee7f0.png) #fee7f0 rgba(254, 231, 240, 1)
-  - Amour platonique ![#fd6c9e](https://placehold.co/15x15/fd6c9e/fd6c9e.png) #fd6c9e rgba(253, 108, 158, 1)
-  - Romantisme ![#ff6f7d](https://placehold.co/15x15/ff6f7d/ff6f7d.png) #ff6f7d rgba(255, 111, 125, 1)
+  - Amour platonique ![#ff6f7d](https://placehold.co/15x15/ff6f7d/ff6f7d.png) #ff6f7d rgba(255, 111, 125, 1)
+  - Romantisme  ![#fd6c9e](https://placehold.co/15x15/fd6c9e/fd6c9e.png) #fd6c9e rgba(253, 108, 158, 1) 
   - Passion ![#c72c48](https://placehold.co/15x15/c72c48/c72c48.png) #c72c48 rgba(199, 44, 72, 1)
 
 Ombres et lumières : orange/brown tones
