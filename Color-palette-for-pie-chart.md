@@ -9,11 +9,10 @@
 https://encycolorpedia.fr/named
 
 Amour : rose tones
-  - Amitié ![#ffe5ec](https://placehold.co/15x15/ffe5ec/ffe5ec.png) #ffe5ec rgba(255, 229, 236, 1)
-  - Amour malheureux ![#ffc2d1](https://placehold.co/15x15/ffc2d1/ffc2d1.png) #ffc2d1 rgba(255, 194, 209, 1)
-  - Romantisme ![#ffb3c6](https://placehold.co/15x15/ffb3c6/ffb3c6.png) #ffb3c6 rgba(255, 179, 198, 1)
-  - Femme ![#ff8fab](https://placehold.co/15x15/ff8fab/ff8fab.png) #ff8fab rgb(255, 143, 171, 1)
-  - Aimé (amant) ![#fb6f92](https://placehold.co/15x15/fb6f92/fb6f92.png) #fb6f92 rgba(251, 111, 146, 1)
+  - Amitié ![#fee7f0](https://placehold.co/15x15/fee7f0/fee7f0.png) #fee7f0 rgba(254, 231, 240, 1)
+  - Amour platonique ![#fd6c9e](https://placehold.co/15x15/fd6c9e/fd6c9e.png) #fd6c9e rgba(253, 108, 158, 1)
+  - Romantisme ![#ff6f7d](https://placehold.co/15x15/ff6f7d/ff6f7d.png) #ff6f7d rgba(255, 111, 125, 1)
+  - Passion ![#c72c48](https://placehold.co/15x15/c72c48/c72c48.png) #c72c48 rgba(199, 44, 72, 1)
 
 Ombres et lumières : orange/brown tones
   - Aube ![#ffcb60](https://placehold.co/15x15/ffcb60/ffcb60.png) #ffcb60 rgba(255, 203, 96, 1)
