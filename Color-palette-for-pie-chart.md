@@ -42,7 +42,7 @@ Philosophie : violet tones
  - Etre ![#6910a8](https://placehold.co/15x15/6910a8/6910a8.png) #6910a8 rgba(105, 16, 168, 1)
  - Apprentissage![#461873](https://placehold.co/15x15/461873/461873.png) #461873 rgba(70, 24, 115, 1)
  - Révolte ![#3d0066](https://placehold.co/15x15/3d0066/3d0066.png) #3d0066 rgba(61, 0, 102, 1)
- - Angoisse![#2e006c](https://placehold.co/15x15/2e006c/2e006c.png) #3d0066 rgba(38 9 78, 1) - indigo 25% plus sombre
+ - Angoisse ![#2e006c](https://placehold.co/15x15/2e006c/2e006c.png) #3d0066 rgba(38 9 78, 1) - indigo 25% plus sombre
 
 Attitudes : coral tones
   - Musique et chant ![#fcbf8c](https://placehold.co/15x15/fcbf8c/fcbf8c.png) #fcbf8c rgba(252, 191, 140, 1)
