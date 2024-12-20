@@ -1,4 +1,8 @@
-# Colors for basic graphs
+# Color palette for filled line chart
+
+https://htmlcolorcodes.com/
+
+# Colors for basic charts
 
 - Standard blue rgba(76, 201, 240, 1) ![#4cc9f0](https://placehold.co/15x15/4cc9f0/4cc9f0.png) for simple charts
 - Second blue rgba(72, 149, 239, 1) ![#4895ef](https://placehold.co/15x15/4895ef/4895ef.png) for graduated alpha chart
