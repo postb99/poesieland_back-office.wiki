@@ -53,7 +53,7 @@ Attitudes : coral tones
   - Mouvement ![#fa9846](https://placehold.co/15x15/fa9846/fa9846.png) #fa9846 rgba(250, 152, 70, 1)
   - Toucher ![#f47205](https://placehold.co/15x15/f47205/f47205.png) #f47205 rgba(244, 114, 5, 1)
   - Sommeil ![#d16204](https://placehold.co/15x15/d16204/d16204.png) #d16204 rgba(209, 98, 4, 1)
-  - Félinement vôtre ![#a84f03](https://placehold.co/15x15/a84f03/a84f03.png) #a84f03 rgba(168, 79, 3, 1)
+  - Félinement vôtre ![#A1561C](https://placehold.co/15x15/A1561C/A1561C.png) #A1561C rgb(161, 86, 28)
 
 Saisons: green tones
   - Printemps ![#82c46c](https://placehold.co/15x15/82c46c/82c46c.png) #82c46c rgba(130, 196, 108, 1)
