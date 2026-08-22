@@ -19,9 +19,9 @@ Amour : rose tones
   - Passion ![#c72c48](https://placehold.co/15x15/c72c48/c72c48.png) #c72c48 rgba(199, 44, 72, 1)
 
 Ombres et lumières : orange/brown tones
-  - Aube ![#ffcb60](https://placehold.co/15x15/ffcb60/ffcb60.png) #ffcb60 rgba(255, 203, 96, 1)
-  - Lune ![#fdf1b8](https://placehold.co/15x15/fdf1b8/fdf1b8.png) #fdf1b8 rgba(253, 241, 184, 1)
-  - Ville ![#989758](https://placehold.co/15x15/989758/989758.png) #989758 rgba(152, 151, 88, 1)
+  - Aube ![#FFA300](https://placehold.co/15x15/FFA300/FFA300.png) #FFA300 rgba(255, 163, 0, 1)
+  - Lune ![#FCD757](https://placehold.co/15x15/FCD757/FCD757.png) #FCD757 rgba(252, 215, 87, 1)
+  - Ville ![#8B5B29](https://placehold.co/15x15/8B5B29/8B5B29.png) #8B5B29 rgba(139 91 41, 1)
   - Crépuscule ![#b36700](https://placehold.co/15x15/b36700/b36700.png) #b36700 rgba(179, 103, 0, 1)
   - Nuit ![#2f1b0c](https://placehold.co/15x15/2f1b0c/2f1b0c.png) #2f1b0c rgba(47, 27, 12, 1)
 
