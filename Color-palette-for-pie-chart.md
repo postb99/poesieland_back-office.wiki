@@ -29,14 +29,16 @@ https://encycolorpedia.fr/named
 
 ## Nature : blue tones
 
-- Neige ![#B7D7F0](https://placehold.co/15x15/B7D7F0/B7D7F0.png) `#B7D7F0` — `rgb(183, 215, 240)` — **1.50:1**
-- Flore ![#8EBBE0](https://placehold.co/15x15/8EBBE0/8EBBE0.png) `#8EBBE0` — `rgb(142, 187, 224)` — **2.03:1**
-- Jardin et paysage ![#649CCB](https://placehold.co/15x15/649CCB/649CCB.png) `#649CCB` — `rgb(100, 156, 203)` — **2.93:1**
-- Eau douce ![#4385B9](https://placehold.co/15x15/4385B9/4385B9.png) `#4385B9` — `rgb(67, 133, 185)` — **3.97:1**
-- Ciel ![#2F73A8](https://placehold.co/15x15/2F73A8/2F73A8.png) `#2F73A8` — `rgb(47, 115, 168)` — **5.07:1**
-- Mer ![#245F91](https://placehold.co/15x15/245F91/245F91.png) `#245F91` — `rgb(36, 95, 145)` — **6.73:1**
-- Faune ![#194D78](https://placehold.co/15x15/194D78/194D78.png) `#194D78` — `rgb(25, 77, 120)` — **8.85:1**
-- Climat ![#123B60](https://placehold.co/15x15/123B60/123B60.png) `#123B60` — `rgb(18, 59, 96)` — **11.54:1**
+## Nature : blue tones
+
+- Neige ![#C3DFF3](https://placehold.co/15x15/C3DFF3/C3DFF3.png) `#C3DFF3` — `rgb(195, 223, 243)` — **1.38:1**
+- Flore ![#91C3E8](https://placehold.co/15x15/91C3E8/91C3E8.png) `#91C3E8` — `rgb(145, 195, 232)` — **1.88:1**
+- Jardin et paysage ![#65A6D5](https://placehold.co/15x15/65A6D5/65A6D5.png) `#65A6D5` — `rgb(101, 166, 213)` — **2.64:1**
+- Eau douce ![#3989C2](https://placehold.co/15x15/3989C2/3989C2.png) `#3989C2` — `rgb(57, 137, 194)` — **3.80:1**
+- Ciel ![#2473AD](https://placehold.co/15x15/2473AD/2473AD.png) `#2473AD` — `rgb(36, 115, 173)` — **5.08:1**
+- Mer ![#155E96](https://placehold.co/15x15/155E96/155E96.png) `#155E96` — `rgb(21, 94, 150)` — **6.83:1**
+- Faune ![#104A7A](https://placehold.co/15x15/104A7A/104A7A.png) `#104A7A` — `rgb(16, 74, 122)` — **9.20:1**
+- Climat ![#0A355B](https://placehold.co/15x15/0A355B/0A355B.png) `#0A355B` — `rgb(10, 53, 91)` — **12.55:1**
 
 ## Philosophie : violet tones
 
