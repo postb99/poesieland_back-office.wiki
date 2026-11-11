@@ -47,15 +47,15 @@ https://encycolorpedia.fr/named
 - Portraits ![#8546AF](https://placehold.co/15x15/8546AF/8546AF.png) `#8546AF` — `rgb(133, 70, 175)` — **6.01:1**
 - Temps ![#71379A](https://placehold.co/15x15/71379A/71379A.png) `#71379A` — `rgb(113, 55, 154)` — **7.73:1**
 - Être ![#5E2B83](https://placehold.co/15x15/5E2B83/5E2B83.png) `#5E2B83` — `rgb(94, 43, 131)` — **9.77:1**
-- Apprentissage ![#4D216D](https://placehold.co/15x15/4D216D/4D216D.png) `#4D216D` — `rgb(77, 33, 109)` — **11.97:1**
-- Révolte ![#3D1858](https://placehold.co/15x15/3D1858/3D1858.png) `#3D1858` — `rgb(61, 24, 88)` — **14.29:1**
-- Angoisse ![#2E1044](https://placehold.co/15x15/2E1044/2E1044.png) `#2E1044` — `rgb(46, 16, 68)` — **16.49:1**
+- Apprentissage ![#623A9B](https://placehold.co/15x15/623A9B/623A9B.png) `#623A9B` — `rgb(98, 58, 155)` — **8.00:1**
+- Révolte ![#8A245F](https://placehold.co/15x15/8A245F/8A245F.png) `#8A245F` — `rgb(138, 36, 95)` — **9.10:1**
+- Angoisse ![#29234F](https://placehold.co/15x15/29234F/29234F.png) `#29234F` — `rgb(41, 35, 79)` — **15.20:1**
 
 ## Attitudes : coral tones
 
 - Musique et chant ![#F6C2A0](https://placehold.co/15x15/F6C2A0/F6C2A0.png) `#F6C2A0` — `rgb(246, 194, 160)` — **1.60:1**
 - Mouvement ![#F0A477](https://placehold.co/15x15/F0A477/F0A477.png) `#F0A477` — `rgb(240, 164, 119)` — **2.04:1**
-- Toucher ![#E8844D](https://placehold.co/15x15/E8844D/E8844D.png) `#E8844D` — `rgb(232, 132, 77)` — **2.68:1**
+- Au contact ![#E8844D](https://placehold.co/15x15/E8844D/E8844D.png) `#E8844D` — `rgb(232, 132, 77)` — **2.68:1**
 - Sommeil ![#D56831](https://placehold.co/15x15/D56831/D56831.png) `#D56831` — `rgb(213, 104, 49)` — **3.59:1**
 - Félinement vôtre ![#A1561C](https://placehold.co/15x15/A1561C/A1561C.png) `#A1561C` — `rgb(161, 86, 28)` — **5.44:1**
 
