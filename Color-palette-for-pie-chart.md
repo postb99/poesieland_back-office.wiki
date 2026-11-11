@@ -12,51 +12,56 @@ https://htmlcolorcodes.com/
 
 https://encycolorpedia.fr/named
 
-Amour : rose tones
-  - Amitié ![#fee7f0](https://placehold.co/15x15/fee7f0/fee7f0.png) #fee7f0 rgba(254, 231, 240, 1)
-  - Amour platonique ![#ff6f7d](https://placehold.co/15x15/ff6f7d/ff6f7d.png) #ff6f7d rgba(255, 111, 125, 1)
-  - Romantisme  ![#fd6c9e](https://placehold.co/15x15/fd6c9e/fd6c9e.png) #fd6c9e rgba(253, 108, 158, 1) 
-  - Passion ![#c72c48](https://placehold.co/15x15/c72c48/c72c48.png) #c72c48 rgba(199, 44, 72, 1)
+## Amour : rose tones
 
-Ombres et lumières : orange/brown tones
-  - Aube ![#FFA300](https://placehold.co/15x15/FFA300/FFA300.png) #FFA300 rgba(255, 163, 0, 1)
-  - Lune ![#FCD757](https://placehold.co/15x15/FCD757/FCD757.png) #FCD757 rgba(252, 215, 87, 1)
-  - Ville ![#8B5B29](https://placehold.co/15x15/8B5B29/8B5B29.png) #8B5B29 rgba(139 91 41, 1)
-  - Crépuscule ![#b36700](https://placehold.co/15x15/b36700/b36700.png) #b36700 rgba(179, 103, 0, 1)
-  - Nuit ![#2f1b0c](https://placehold.co/15x15/2f1b0c/2f1b0c.png) #2f1b0c rgba(47, 27, 12, 1)
+- Amitié ![#FFC2D1](https://placehold.co/15x15/FFC2D1/FFC2D1.png) `#FFC2D1` — `rgb(255, 194, 209)` — **1.51:1**
+- Amour platonique ![#F58FA8](https://placehold.co/15x15/F58FA8/F58FA8.png) `#F58FA8` — `rgb(245, 143, 168)` — **2.24:1**
+- Romantisme ![#E85D7D](https://placehold.co/15x15/E85D7D/E85D7D.png) `#E85D7D` — `rgb(232, 93, 125)` — **3.34:1**
+- Passion ![#C72C48](https://placehold.co/15x15/C72C48/C72C48.png) `#C72C48` — `rgb(199, 44, 72)` — **5.41:1**
 
-Nature : blue tones
-  - Neige ![#f4fefe](https://placehold.co/15x15/f4fefe/f4fefe.png) #f4fefe rgba(244, 254, 254, 1)
-  - Flore ![#5472ae](https://placehold.co/15x15/5472ae/5472ae.png) #5472ae rgba(84, 114, 174, 1)
-  - Jardin et paysage ![#79f8f8](https://placehold.co/15x15/79f8f8/79f8f8.png) #79f8f8 rgba(121, 248, 248, 1)
-  - Eau douce ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
-  - Ciel ![#77b5fe](https://placehold.co/15x15/77b5fe/77b5fe.png) #77b5fe rgba(119, 181, 254, 1)
-  - Mer ![#007fff](https://placehold.co/15x15/007fff/007fff.png) #007fff rgba(0, 127, 255, 1)
-  - Faune ![#048b9a](https://placehold.co/15x15/048b9a/048b9a.png) #048b9a rgba(4, 139, 154, 1)
-  - Climat ![#327ab7](https://placehold.co/15x15/327ab7/327ab7.png) #327ab7 rgb(50, 122, 183, 1)
+## Ombres et lumières : orange / brown tones
 
- 
-Philosophie : violet tones
- - Enfance et adolescence ![#F5EBFD](https://placehold.co/15x15/F5EBFD/F5EBFD.png) #F5EBFD rgba(247, 235, 253, 1)
- - Espoir ![#eabffa](https://placehold.co/15x15/eabffa/eabffa.png) #eabffa rgba(234, 191, 250, 1)
- - Création ![#dc93f6](https://placehold.co/15x15/dc93f6/dc93f6.png) #dc93f6 rgba(220, 147, 246, 1)
- - Foi ![#cb5df1](https://placehold.co/15x15/cb5df1/cb5df1.png) #cb5df1 rgba(203, 93, 241, 1)
- - Portraits ![#b333e9](https://placehold.co/15x15/b333e9/b333e9.png) #b333e9 rgba(179, 51, 233, 1)
- - Temps ![#8c07dd](https://placehold.co/15x15/8c07dd/8c07dd.png) #8c07dd rgba(140, 7, 221, 1)
- - Etre ![#6910a8](https://placehold.co/15x15/6910a8/6910a8.png) #6910a8 rgba(105, 16, 168, 1)
- - Apprentissage![#461873](https://placehold.co/15x15/461873/461873.png) #461873 rgba(70, 24, 115, 1)
- - Révolte ![#3d0066](https://placehold.co/15x15/3d0066/3d0066.png) #3d0066 rgba(61, 0, 102, 1)
- - Angoisse ![#2e006c](https://placehold.co/15x15/2e006c/2e006c.png) #3d0066 rgba(38 9 78, 1) - indigo 25% plus sombre
+- Aube ![#F5C16A](https://placehold.co/15x15/F5C16A/F5C16A.png) `#F5C16A` — `rgb(245, 193, 106)` — **1.65:1**
+- Lune ![#E5A33C](https://placehold.co/15x15/E5A33C/E5A33C.png) `#E5A33C` — `rgb(229, 163, 60)` — **2.18:1**
+- Ville ![#B9792B](https://placehold.co/15x15/B9792B/B9792B.png) `#B9792B` — `rgb(185, 121, 43)` — **3.60:1**
+- Crépuscule ![#8B5B29](https://placehold.co/15x15/8B5B29/8B5B29.png) `#8B5B29` — `rgb(139, 91, 41)` — **5.79:1**
+- Nuit ![#2F1B0C](https://placehold.co/15x15/2F1B0C/2F1B0C.png) `#2F1B0C` — `rgb(47, 27, 12)` — **16.37:1**
 
-Attitudes : coral tones
-  - Musique et chant ![#fcbf8c](https://placehold.co/15x15/fcbf8c/fcbf8c.png) #fcbf8c rgba(252, 191, 140, 1)
-  - Mouvement ![#fa9846](https://placehold.co/15x15/fa9846/fa9846.png) #fa9846 rgba(250, 152, 70, 1)
-  - Toucher ![#f47205](https://placehold.co/15x15/f47205/f47205.png) #f47205 rgba(244, 114, 5, 1)
-  - Sommeil ![#d16204](https://placehold.co/15x15/d16204/d16204.png) #d16204 rgba(209, 98, 4, 1)
-  - Félinement vôtre ![#A1561C](https://placehold.co/15x15/A1561C/A1561C.png) #A1561C rgb(161, 86, 28)
+## Nature : blue tones
 
-Saisons: green tones
-  - Printemps ![#82c46c](https://placehold.co/15x15/82c46c/82c46c.png) #82c46c rgba(130, 196, 108, 1)
-  - Eté ![#00561b](https://placehold.co/15x15/00561b/00561b.png) #00561b rgba(0, 86, 27, 1)
-  - Automne ![#1b4f08](https://placehold.co/15x15/1b4f08/1b4f08.png) #1b4f08 rgba(27, 79, 8, 1)
-  - Hiver ![#18391e](https://placehold.co/15x15/18391e/18391e.png) #18391e rgba(24, 57, 30, 1)
+- Neige ![#B7D7F0](https://placehold.co/15x15/B7D7F0/B7D7F0.png) `#B7D7F0` — `rgb(183, 215, 240)` — **1.50:1**
+- Flore ![#8EBBE0](https://placehold.co/15x15/8EBBE0/8EBBE0.png) `#8EBBE0` — `rgb(142, 187, 224)` — **2.03:1**
+- Jardin et paysage ![#649CCB](https://placehold.co/15x15/649CCB/649CCB.png) `#649CCB` — `rgb(100, 156, 203)` — **2.93:1**
+- Eau douce ![#4385B9](https://placehold.co/15x15/4385B9/4385B9.png) `#4385B9` — `rgb(67, 133, 185)` — **3.97:1**
+- Ciel ![#2F73A8](https://placehold.co/15x15/2F73A8/2F73A8.png) `#2F73A8` — `rgb(47, 115, 168)` — **5.07:1**
+- Mer ![#245F91](https://placehold.co/15x15/245F91/245F91.png) `#245F91` — `rgb(36, 95, 145)` — **6.73:1**
+- Faune ![#194D78](https://placehold.co/15x15/194D78/194D78.png) `#194D78` — `rgb(25, 77, 120)` — **8.85:1**
+- Climat ![#123B60](https://placehold.co/15x15/123B60/123B60.png) `#123B60` — `rgb(18, 59, 96)` — **11.54:1**
+
+## Philosophie : violet tones
+
+- Enfance et adolescence ![#D7B6ED](https://placehold.co/15x15/D7B6ED/D7B6ED.png) `#D7B6ED` — `rgb(215, 182, 237)` — **1.78:1**
+- Espoir ![#C49ADF](https://placehold.co/15x15/C49ADF/C49ADF.png) `#C49ADF` — `rgb(196, 154, 223)` — **2.32:1**
+- Création ![#AE7ACF](https://placehold.co/15x15/AE7ACF/AE7ACF.png) `#AE7ACF` — `rgb(174, 122, 207)` — **3.24:1**
+- Foi ![#985CC0](https://placehold.co/15x15/985CC0/985CC0.png) `#985CC0` — `rgb(152, 92, 192)` — **4.54:1**
+- Portraits ![#8546AF](https://placehold.co/15x15/8546AF/8546AF.png) `#8546AF` — `rgb(133, 70, 175)` — **6.01:1**
+- Temps ![#71379A](https://placehold.co/15x15/71379A/71379A.png) `#71379A` — `rgb(113, 55, 154)` — **7.73:1**
+- Être ![#5E2B83](https://placehold.co/15x15/5E2B83/5E2B83.png) `#5E2B83` — `rgb(94, 43, 131)` — **9.77:1**
+- Apprentissage ![#4D216D](https://placehold.co/15x15/4D216D/4D216D.png) `#4D216D` — `rgb(77, 33, 109)` — **11.97:1**
+- Révolte ![#3D1858](https://placehold.co/15x15/3D1858/3D1858.png) `#3D1858` — `rgb(61, 24, 88)` — **14.29:1**
+- Angoisse ![#2E1044](https://placehold.co/15x15/2E1044/2E1044.png) `#2E1044` — `rgb(46, 16, 68)` — **16.49:1**
+
+## Attitudes : coral tones
+
+- Musique et chant ![#F6C2A0](https://placehold.co/15x15/F6C2A0/F6C2A0.png) `#F6C2A0` — `rgb(246, 194, 160)` — **1.60:1**
+- Mouvement ![#F0A477](https://placehold.co/15x15/F0A477/F0A477.png) `#F0A477` — `rgb(240, 164, 119)` — **2.04:1**
+- Toucher ![#E8844D](https://placehold.co/15x15/E8844D/E8844D.png) `#E8844D` — `rgb(232, 132, 77)` — **2.68:1**
+- Sommeil ![#D56831](https://placehold.co/15x15/D56831/D56831.png) `#D56831` — `rgb(213, 104, 49)` — **3.59:1**
+- Félinement vôtre ![#A1561C](https://placehold.co/15x15/A1561C/A1561C.png) `#A1561C` — `rgb(161, 86, 28)` — **5.44:1**
+
+## Saisons : green tones
+
+- Printemps ![#B4D9A6](https://placehold.co/15x15/B4D9A6/B4D9A6.png) `#B4D9A6` — `rgb(180, 217, 166)` — **1.57:1**
+- Été ![#82C46C](https://placehold.co/15x15/82C46C/82C46C.png) `#82C46C` — `rgb(130, 196, 108)` — **2.09:1**
+- Automne ![#4D963D](https://placehold.co/15x15/4D963D/4D963D.png) `#4D963D` — `rgb(77, 150, 61)` — **3.66:1**
+- Hiver ![#1B4F08](https://placehold.co/15x15/1B4F08/1B4F08.png) `#1B4F08` — `rgb(27, 79, 8)` — **9.68:1**
