@@ -40,16 +40,16 @@ https://encycolorpedia.fr/named
 
 ## Philosophie : violet tones
 
-- Enfance et adolescence ![#D7B6ED](https://placehold.co/15x15/D7B6ED/D7B6ED.png) `#D7B6ED` — `rgb(215, 182, 237)` — **1.78:1**
-- Espoir ![#C49ADF](https://placehold.co/15x15/C49ADF/C49ADF.png) `#C49ADF` — `rgb(196, 154, 223)` — **2.32:1**
-- Création ![#AE7ACF](https://placehold.co/15x15/AE7ACF/AE7ACF.png) `#AE7ACF` — `rgb(174, 122, 207)` — **3.24:1**
-- Foi ![#985CC0](https://placehold.co/15x15/985CC0/985CC0.png) `#985CC0` — `rgb(152, 92, 192)` — **4.54:1**
-- Portraits ![#8546AF](https://placehold.co/15x15/8546AF/8546AF.png) `#8546AF` — `rgb(133, 70, 175)` — **6.01:1**
-- Temps ![#71379A](https://placehold.co/15x15/71379A/71379A.png) `#71379A` — `rgb(113, 55, 154)` — **7.73:1**
-- Être ![#5E2B83](https://placehold.co/15x15/5E2B83/5E2B83.png) `#5E2B83` — `rgb(94, 43, 131)` — **9.77:1**
-- Apprentissage ![#623A9B](https://placehold.co/15x15/623A9B/623A9B.png) `#623A9B` — `rgb(98, 58, 155)` — **8.00:1**
-- Révolte ![#8A245F](https://placehold.co/15x15/8A245F/8A245F.png) `#8A245F` — `rgb(138, 36, 95)` — **9.10:1**
-- Angoisse ![#29234F](https://placehold.co/15x15/29234F/29234F.png) `#29234F` — `rgb(41, 35, 79)` — **15.20:1**
+- Enfance et adolescence ![#D9B9F0](https://placehold.co/15x15/D9B9F0/D9B9F0.png) `#D9B9F0` — `rgb(217, 185, 240)` — **1.73:1**
+- Espoir ![#CBA3E8](https://placehold.co/15x15/CBA3E8/CBA3E8.png) `#CBA3E8` — `rgb(203, 163, 232)` — **2.11:1**
+- Création ![#B98CDD](https://placehold.co/15x15/B98CDD/B98CDD.png) `#B98CDD` — `rgb(185, 140, 221)` — **2.67:1**
+- Foi ![#A675D1](https://placehold.co/15x15/A675D1/A675D1.png) `#A675D1` — `rgb(166, 117, 209)` — **3.45:1**
+- Portraits ![#925FC3](https://placehold.co/15x15/925FC3/925FC3.png) `#925FC3` — `rgb(146, 95, 195)` — **4.52:1**
+- Temps ![#8050B2](https://placehold.co/15x15/8050B2/8050B2.png) `#8050B2` — `rgb(128, 80, 178)` — **5.66:1**
+- Être ![#6E429E](https://placehold.co/15x15/6E429E/6E429E.png) `#6E429E` — `rgb(110, 66, 158)` — **7.15:1**
+- Apprentissage ![#713B91](https://placehold.co/15x15/713B91/713B91.png) `#713B91` — `rgb(113, 59, 145)` — **7.67:1**
+- Révolte ![#74366F](https://placehold.co/15x15/74366F/74366F.png) `#74366F` — `rgb(116, 54, 111)` — **8.40:1**
+- Angoisse ![#29234F](https://placehold.co/15x15/29234F/29234F.png) `#29234F` — `rgb(41, 35, 79)` — **14.51:1**
 
 ## Attitudes : coral tones
 
