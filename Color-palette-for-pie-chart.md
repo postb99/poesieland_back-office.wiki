@@ -29,8 +29,6 @@ https://encycolorpedia.fr/named
 
 ## Nature : blue tones
 
-## Nature : blue tones
-
 - Neige ![#C3DFF3](https://placehold.co/15x15/C3DFF3/C3DFF3.png) `#C3DFF3` — `rgb(195, 223, 243)` — **1.38:1**
 - Flore ![#91C3E8](https://placehold.co/15x15/91C3E8/91C3E8.png) `#91C3E8` — `rgb(145, 195, 232)` — **1.88:1**
 - Jardin et paysage ![#65A6D5](https://placehold.co/15x15/65A6D5/65A6D5.png) `#65A6D5` — `rgb(101, 166, 213)` — **2.64:1**
